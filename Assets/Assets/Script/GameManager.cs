@@ -11,7 +11,7 @@ public class GameManager : MonoBehaviour
     [SerializeField] int enemyCount = 3;
 
     public List<EnemyAI> enemies = new();
-    private float waveDelay = 10f;
+    private float waveDelay = 9f;
     private float enemySpawnRange = 20f;
     private float speed = 3.4f;
     private int enemyHealth = 200;
